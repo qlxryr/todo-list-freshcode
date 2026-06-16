@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f5f9;
+  color: #1f2937;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+}
+
+.todo-card {
+  width: 100%;
+  max-width: 620px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.12);
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 36px;
+}
+
+.subtitle {
+  margin: 0 0 22px;
+  color: #6b7280;
+}
+
+.todo-form {
+  display: flex;
+  gap: 10px;
+}
+
+.todo-form input {
+  flex: 1;
+  padding: 14px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+.todo-form input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.todo-form button,
+.filter-btn,
+.secondary-btn {
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.todo-form button {
+  padding: 14px 20px;
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.error {
+  min-height: 22px;
+  margin: 8px 0;
+  color: #dc2626;
+  font-size: 14px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  margin: 12px 0 18px;
+}
+
+.filter-btn {
+  padding: 9px 13px;
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.filter-btn.active {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  margin-bottom: 10px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+}
+
+.todo-item.completed .todo-text {
+  color: #9ca3af;
+  text-decoration: line-through;
+}
+
+.todo-text {
+  flex: 1;
+  word-break: break-word;
+}
+
+.delete-btn {
+  border: none;
+  background: #ef4444;
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 28px;
+  color: #6b7280;
+  background: #f9fafb;
+  border-radius: 14px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+  color: #6b7280;
+}
+
+.secondary-btn {
+  padding: 9px 12px;
+  background: #e5e7eb;
+  color: #374151;
+}
+
+@media (max-width: 520px) {
+  .todo-form,
+  .footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .todo-form button {
+    width: 100%;
+  }
+}

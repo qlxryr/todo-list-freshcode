@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ToDo List</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="todo-card">
+      <h1>ToDo List</h1>
+      <p class="subtitle">Додайте завдання, позначайте виконані та зберігайте список у браузері.</p>
+
+      <form id="todo-form" class="todo-form">
+        <input
+          id="todo-input"
+          type="text"
+          placeholder="Введіть нове завдання..."
+          autocomplete="off"
+        />
+        <button type="submit">Додати</button>
+      </form>
+
+      <p id="error-message" class="error"></p>
+
+      <div class="toolbar">
+        <button class="filter-btn active" data-filter="all">Усі</button>
+        <button class="filter-btn" data-filter="active">Активні</button>
+        <button class="filter-btn" data-filter="completed">Виконані</button>
+      </div>
+
+      <ul id="todo-list" class="todo-list"></ul>
+
+      <div class="footer">
+        <span id="task-counter">0 завдань</span>
+        <button id="clear-completed" class="secondary-btn">Очистити виконані</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="storage.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
